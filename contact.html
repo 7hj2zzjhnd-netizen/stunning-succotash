@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work With Me — Inner Flame Records</title>
+  <meta name="description" content="Tell Paige about your project, submit a demo, and book a free 15-minute call to see if Inner Flame Records is the right fit for your record.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M12 2c1.5 3.5-1 5.5-2.5 7.5C7.8 11.7 7 13.5 7 15.5A5 5 0 0 0 17 15.5c0-1.6-.6-3-1.5-4.2-.4 1-1 1.7-2 2.2.6-2.6-.2-5.2-1.5-7C11.6 5 11.5 3.4 12 2z" fill="url(#flameGrad)"/>
+        <defs><linearGradient id="flameGrad" x1="7" y1="20" x2="17" y2="4" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#a33b12"/><stop offset=".5" stop-color="#e8722c"/><stop offset="1" stop-color="#f5a623"/>
+        </linearGradient></defs>
+      </svg>
+      Inner Flame Records
+    </a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Paige</a></li>
+      <li><a href="gear.html">Gear</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html" aria-current="page">Work With Me</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <section class="page-head">
+    <div class="wrap">
+      <p class="section-label">Work With Me</p>
+      <h1>Tell me about your music.</h1>
+      <p class="lede">
+        The more you share, the faster I can tell you honestly whether I'm the
+        right person for your record — and what the next step would be.
+        Rough demos and voice memos are absolutely welcome. I reply to
+        everything, usually within a few days.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap two-col">
+
+      <!-- ======================= INQUIRY FORM ======================= -->
+      <div>
+        <h2>Project inquiry</h2>
+
+        <!-- SETUP REQUIRED: This form uses Formspree (free tier: 50
+             submissions/month, sent straight to your email).
+             1. Create a free account at https://formspree.io
+             2. Create a new form, copy your form ID
+             3. Replace YOUR_FORM_ID in the action below.
+             Full steps in the README. -->
+        <div class="placeholder-note">
+          ⚙️ Setup needed — this form won't send until you connect it to
+          Formspree (free). See "Contact form" in the README. Takes ~5 minutes.
+        </div>
+
+        <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+
+          <div class="field">
+            <label for="name">Your name *</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+
+          <div class="field">
+            <label for="artist">Artist / band name</label>
+            <input type="text" id="artist" name="artist_name">
+          </div>
+
+          <div class="field">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+
+          <div class="field">
+            <label for="service">What are you looking for? *</label>
+            <select id="service" name="service" required>
+              <option value="">Choose one…</option>
+              <option>Full production (start to finish)</option>
+              <option>Recording / tracking</option>
+              <option>Mixing</option>
+              <option>Not sure yet — let's talk</option>
+              <option>Something else</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="demo">Demo link
+              <span class="hint">SoundCloud, Dropbox, Google Drive, Bandcamp, voice memo — anything works. Links only, please (no attachments).</span>
+            </label>
+            <input type="url" id="demo" name="demo_link" placeholder="https://…">
+          </div>
+
+          <div class="field">
+            <label for="influences">Who do you sound like / who do you love?
+              <span class="hint">A few artists or records that point at the sound in your head.</span>
+            </label>
+            <input type="text" id="influences" name="influences">
+          </div>
+
+          <div class="field">
+            <label for="vision">Your vision for this project *
+              <span class="hint">What is it (single, EP, album)? What do you want people to feel when they hear it? What does "success" look like for you?</span>
+            </label>
+            <textarea id="vision" name="vision" required></textarea>
+          </div>
+
+          <div class="field">
+            <label for="timeline">Timeline &amp; budget
+              <span class="hint">When do you want to start, and roughly what budget are you working with? A range is fine — this just helps me scope honestly.</span>
+            </label>
+            <input type="text" id="timeline" name="timeline_budget">
+          </div>
+
+          <div class="field">
+            <label for="anything">Anything else I should know?
+              <span class="hint">Where you're based, how you found me, past recording experience, the story behind the songs — whatever helps.</span>
+            </label>
+            <textarea id="anything" name="anything_else"></textarea>
+          </div>
+
+          <!-- Honeypot spam trap — humans never see or fill this -->
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+          <button type="submit" class="btn btn-flame" style="border: none; cursor: pointer; justify-self: start;">
+            Send It
+          </button>
+          <p class="form-note">
+            Everything you send stays between us. I listen to every demo
+            personally, and I'll reply either way — even if the honest answer
+            is that I'm not the right fit.
+          </p>
+        </form>
+      </div>
+
+      <!-- ======================= BOOK A CALL ======================= -->
+      <div id="book">
+        <h2>Or just book 15 minutes</h2>
+        <p class="muted">
+          Sometimes it's easier to talk. Grab a free 15-minute video call
+          (Google Meet or FaceTime — your choice) and tell me about your
+          project. No prep needed, no pressure. It's just a conversation to
+          see if we click.
+        </p>
+
+        <!-- SETUP REQUIRED: This uses Calendly's free plan (one event type,
+             unlimited bookings, Google Meet built in).
+             1. Create a free account at https://calendly.com
+             2. Make a "15 Minute Intro Call" event type
+             3. Replace YOUR_CALENDLY_LINK below (both places) with your
+                scheduling link, e.g. https://calendly.com/innerflame/15min
+             Alternative: Google Calendar appointment schedules also work —
+             see the README for both options. -->
+        <div class="placeholder-note">
+          ⚙️ Setup needed — connect this to your free Calendly account.
+          See "Booking calls" in the README. Takes ~10 minutes.
+        </div>
+
+        <!-- Calendly inline embed. After setup this shows your live calendar
+             right on the page. -->
+        <div class="calendly-inline-widget"
+             data-url="https://calendly.com/YOUR_CALENDLY_LINK?hide_gdpr_banner=1&background_color=1c1719&text_color=ece5df&primary_color=e8722c"
+             style="min-width:300px;height:640px;"></div>
+        <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+
+        <p class="center mt-2">
+          <a class="btn btn-ghost" href="https://calendly.com/YOUR_CALENDLY_LINK" target="_blank" rel="noopener">
+            Open Booking Page in New Tab
+          </a>
+        </p>
+
+        <p class="muted small mt-2">
+          Prefer FaceTime? Book any slot and mention FaceTime in the notes —
+          I'll send you a link instead of the Google Meet invite.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>© <span id="year"></span> Inner Flame Records. All rights reserved.</p>
+    <ul class="footer-links">
+      <li><a href="about.html">About</a></li>
+      <li><a href="gear.html">Gear</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="https://www.instagram.com/YOUR_INSTAGRAM_HANDLE" target="_blank" rel="noopener">Instagram</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
