@@ -10,9 +10,9 @@
   --ink: #ece5df;         /* primary text — warm off-white */
   --ink-soft: #b3a89f;    /* secondary text */
   --ink-faint: #7d746c;   /* captions, labels */
-  --flame: #e8722c;       /* primary accent — ember orange */
-  --flame-hot: #f5a623;   /* highlight — flame yellow */
-  --flame-deep: #a33b12;  /* pressed / borders */
+  --flame: #f0b428;       /* primary accent — brand yellow */
+  --flame-hot: #ffd35c;   /* highlight — bright flame yellow */
+  --flame-deep: #b97c0e;  /* pressed / borders — deep gold */
   --line: #2e2726;        /* hairline borders */
   --radius: 10px;
   --max: 1080px;
@@ -107,8 +107,8 @@ img { max-width: 100%; display: block; }
   position: relative;
   padding: 7rem 0 6rem;
   background:
-    radial-gradient(ellipse 90% 65% at 50% 108%, rgba(232, 114, 44, 0.28), transparent 62%),
-    radial-gradient(ellipse 45% 35% at 50% 112%, rgba(245, 166, 35, 0.22), transparent 70%),
+    radial-gradient(ellipse 90% 65% at 50% 108%, rgba(240, 180, 40, 0.26), transparent 62%),
+    radial-gradient(ellipse 45% 35% at 50% 112%, rgba(255, 211, 92, 0.2), transparent 70%),
     var(--bg-deep);
   text-align: center;
   overflow: hidden;
@@ -137,10 +137,10 @@ img { max-width: 100%; display: block; }
 
 .btn-flame {
   background: linear-gradient(135deg, var(--flame-hot), var(--flame) 55%, var(--flame-deep));
-  color: #1a0d05;
-  box-shadow: 0 4px 24px rgba(232, 114, 44, 0.35);
+  color: #221803;
+  box-shadow: 0 4px 24px rgba(240, 180, 40, 0.35);
 }
-.btn-flame:hover { box-shadow: 0 6px 32px rgba(232, 114, 44, 0.5); }
+.btn-flame:hover { box-shadow: 0 6px 32px rgba(240, 180, 40, 0.5); }
 
 .btn-ghost {
   border: 1px solid var(--line); color: var(--ink);
@@ -233,7 +233,7 @@ input[type="text"], input[type="email"], input[type="url"], select, textarea {
 }
 input:focus, select:focus, textarea:focus {
   outline: none; border-color: var(--flame);
-  box-shadow: 0 0 0 3px rgba(232, 114, 44, 0.18);
+  box-shadow: 0 0 0 3px rgba(240, 180, 40, 0.18);
 }
 textarea { resize: vertical; min-height: 120px; }
 
@@ -260,7 +260,7 @@ textarea { resize: vertical; min-height: 120px; }
 
 .band {
   background:
-    radial-gradient(ellipse 70% 100% at 50% 130%, rgba(232, 114, 44, 0.22), transparent 65%),
+    radial-gradient(ellipse 70% 100% at 50% 130%, rgba(240, 180, 40, 0.2), transparent 65%),
     var(--bg-deep);
   border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
   text-align: center; padding: 4rem 0;
@@ -287,7 +287,7 @@ textarea { resize: vertical; min-height: 120px; }
 .page-head {
   padding: 4.5rem 0 3rem;
   background:
-    radial-gradient(ellipse 80% 90% at 50% 130%, rgba(232, 114, 44, 0.14), transparent 65%),
+    radial-gradient(ellipse 80% 90% at 50% 130%, rgba(240, 180, 40, 0.13), transparent 65%),
     var(--bg-deep);
   border-bottom: 1px solid var(--line);
 }

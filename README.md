@@ -1,7 +1,7 @@
-# Inner Flame Records — Website
+# Inner Flame Recording Co. — Website
 
-This is the complete website for Inner Flame Records: five pages of plain
-HTML and CSS, no subscriptions required. It's designed to be hosted **free
+This is the complete website for Inner Flame Recording Co.: five pages of
+plain HTML and CSS, no subscriptions required. It's designed to be hosted **free
 on GitHub Pages** — the only thing you ever pay for is your domain name
 (usually $10–20/year).
 
@@ -10,7 +10,7 @@ on GitHub Pages** — the only thing you ever pay for is your domain name
 | File | Page |
 |---|---|
 | `index.html` | Homepage — the vibe, how you work, selected work |
-| `about.html` | About Paige — your story |
+| `about.html` | About Matthew — your story |
 | `gear.html` | Gear list + gear philosophy |
 | `contact.html` | Inquiry/demo form + 15-minute call booking |
 | `gallery.html` | Photo gallery linking to Instagram |
@@ -100,11 +100,10 @@ Calendly `<div>` + `<script>` block in `contact.html`.
 
 ## 5. Gallery / Instagram
 
-In `gallery.html`, first replace every `YOUR_INSTAGRAM_HANDLE` with your
-real handle (it also appears in the footer of **every** page — a
-find-and-replace across all files gets them all).
+All Instagram links across the site already point to
+[@innerflamerecording.co](https://www.instagram.com/innerflamerecording.co).
 
-Then fill the photo grid, two options:
+To fill the photo grid, two options:
 
 - **Option A — simple and free (recommended):** Save 6–12 favorite photos
   into an `images/` folder in this repo. Turn each placeholder tile into:
@@ -137,25 +136,44 @@ Checklist:
       (each supports a Spotify/Bandcamp/SoundCloud embed: on the platform,
       choose Share → Embed, copy the `<iframe>` code, paste it over the
       dashed "embed slot" box)
-- [ ] `about.html` — rewrite each section with your real story (the
-      bracketed paragraphs are writing prompts), add a photo of yourself
-- [ ] `gear.html` — rewrite the gear philosophy in your own words and
-      replace the example gear lists with your actual gear
+- [ ] `about.html` — the story is drafted from your existing site and
+      public listings; check every fact, fill in the [bracketed] details,
+      and add a photo of yourself
+- [ ] `gear.html` — copy your real gear list over from
+      innerflamerecording.co/gear (the lists there now are a formatting
+      template; the old site blocks robots so it couldn't be copied
+      automatically)
 - [ ] `contact.html` — Formspree ID + Calendly link (steps above)
-- [ ] All pages — find-and-replace `YOUR_INSTAGRAM_HANDLE`
 - [ ] `gallery.html` — add real photos
+- [ ] Add your logo (see "Adding your logo" below)
 - [ ] Delete every `placeholder-note` box as you finish each page
-- [ ] Homepage + page intros — tweak any copy that doesn't sound like you.
-      The words there now are a starting voice, not gospel.
+- [ ] All copy — tweak anything that doesn't sound like you. The words
+      there now are a starting voice, not gospel.
+
+## Adding your logo
+
+The flame mark in the header is a stand-in SVG. To use your real logo:
+
+1. Put the file in an `images/` folder (PNG with transparent background,
+   or SVG, works best on the dark background).
+2. In each HTML page, find the `<a class="brand" ...>` block in the header
+   and replace the inline `<svg>...</svg>` with:
+   ```html
+   <img src="images/logo.png" alt="Inner Flame Recording Co." style="height: 26px;">
+   ```
+   If your logo already includes the words "Inner Flame Recording Co.",
+   also delete the text after the image so it isn't doubled.
 
 **Adding images:** create an `images/` folder in the repo, drop files in,
-and reference them like `<img src="images/paige.jpg" alt="...">`. Keep
+and reference them like `<img src="images/matthew.jpg" alt="...">`. Keep
 photos under ~500KB each so pages load fast (export at ~1600px wide).
 
 ## Changing the look
 
 All colors live at the top of `css/style.css` in the `:root` block —
-change `--flame`, `--bg`, etc. and the whole site follows. Fonts are
+change `--flame`, `--bg`, etc. and the whole site follows. The accent is
+currently the brand yellow (`--flame: #f0b428`); if your logo uses a
+slightly different yellow, update that one variable to match it exactly. Fonts are
 [Fraunces](https://fonts.google.com/specimen/Fraunces) (headlines) and
 [Inter](https://fonts.google.com/specimen/Inter) (body), loaded from Google
 Fonts in each page's `<head>`.
